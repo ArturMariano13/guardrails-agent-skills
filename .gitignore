@@ -1,0 +1,9 @@
+# banco descompactado (o .zip é versionado)
+data/agent_skills_sample.db
+# embeddings: ~110 MB, recalculados pelo notebook
+data/intermediario/lda_bertopic/guardrails_embeddings.npy
+data/intermediario/lda_bertopic/guardrails_embeddings_digital.txt
+.ipynb_checkpoints/
+__pycache__/
+venv/
+.venv/
